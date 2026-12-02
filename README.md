@@ -289,6 +289,8 @@
 
 ![github](image/alg_R.png) [Prebid Sales Agent](https://github.com/prebid/salesagent) - Alpha Ad Context Protocol sales agent with Google Ad Manager integration; see the reported [GAM pause/resume issue](https://github.com/prebid/salesagent/issues/2636).
 
+![web](image/alg_I.png) [Google Ads Transparency MCP](https://apify.com/johnvc/google-ads-transparency-api) - Hosted MCP tool and API that returns the ads an advertiser runs from Google Ads Transparency Center, with formats, regions and first and last shown dates; read-only.
+
 ---
 
 ## Header Bidding & Programmatic
