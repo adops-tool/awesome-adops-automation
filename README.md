@@ -291,6 +291,8 @@
 
 ![web](image/alg_I.png) [Google Ads Transparency MCP](https://apify.com/johnvc/google-ads-transparency-api) - Hosted MCP tool and API that returns the ads an advertiser runs from Google Ads Transparency Center, with formats, regions and first and last shown dates; read-only.
 
+![github](image/alg_R.png) [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server for comparing spend and conversions across connected ad accounts in an Improvado workspace.
+
 ---
 
 ## Header Bidding & Programmatic
