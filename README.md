@@ -291,6 +291,8 @@
 
 ![web](image/alg_I.png) [Google Ads Transparency MCP](https://apify.com/johnvc/google-ads-transparency-api) - Hosted MCP tool and API that returns the ads an advertiser runs from Google Ads Transparency Center, with formats, regions and first and last shown dates; read-only.
 
+![github](image/alg_R.png) [Sprites Ads MCP](https://github.com/sprites-ai/ads-mcp-servers) - Hosted remote MCP server for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads; every change is proposed as an approval card and runs only after approval.
+
 ---
 
 ## Header Bidding & Programmatic
