@@ -281,8 +281,6 @@
 
 ![github](image/alg_R.png) [Programmatic Skills](https://github.com/scumunna/programmatic-skills) - Agent playbooks for programmatic trading, CM360 trafficking, tag management, and reporting.
 
-![github](image/alg_R.png) [AdTraffic.ai Kiki](https://github.com/kikiavalon/adtraffic) - Experimental CM360 trafficking assistant; its author states that the live API path is unverified.
-
 ![github](image/alg_R.png) [IAB Tech Lab Buyer Agent](https://github.com/IABTechLab/buyer-agent) - Agent project for discovering inventory and negotiating programmatic direct deals using OpenDirect.
 
 ![github](image/alg_R.png) [IAB Tech Lab Seller Agent](https://github.com/IABTechLab/seller-agent) - Agent project for managing publisher inventory and programmatic deal negotiations.
